@@ -1,0 +1,29 @@
+name: lieferpanel
+description: A Flutter delivery routing and offline synchronization lab.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.0
+  flutter: ">=3.50.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_map: ^8.4.0
+  flutter_riverpod: ^3.5.0
+  geolocator: ^14.0.2
+  http: ^1.6.0
+  latlong2: ^0.9.1
+  material_ui: ^1.13.0
+  path_provider: ^2.1.6
+  shared_preferences: ^2.5.0
+  url_launcher: ^6.3.2
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
